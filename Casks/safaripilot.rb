@@ -1,6 +1,6 @@
 cask "safaripilot" do
-  version "0.5.0"
-  sha256 "d0bfab4a13dde7eda366f40cae030f1688dada16444212e4839153b9aeec8ce9"
+  version "0.5.1"
+  sha256 "b9cec76de6c2b80f8311114c961f92d74542e54dee8a7632872dbdbe2377463e"
 
   url "https://github.com/johnsusek/SafariPilotMCP/releases/download/v#{version}/SafariPilot-#{version}.dmg"
   name "SafariPilot"
