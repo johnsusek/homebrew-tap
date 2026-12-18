@@ -1,6 +1,6 @@
 cask "theseus" do
-  version "0.7.0"
-  sha256 "4dc3499088924cb8c3dbab9b7c8847595a90dbcb5ccb523d2f90b84f7d2bd4de"
+  version "0.8.0"
+  sha256 "3d4a11994599f21db4eb733cedf6fa8411387c4bf9ae0ad6173bc522bc9623dd"
 
   url "https://github.com/johnsusek/Theseus/releases/download/v#{version}/Theseus-#{version}.dmg"
   name "Theseus"
