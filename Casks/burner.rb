@@ -1,6 +1,6 @@
 cask "burner" do
-  version "0.1.0"
-  sha256 "d78e4693a69207917aac0bf07e8c7603e564cba1802dba77cb6256005ac78531"
+  version "0.2.0"
+  sha256 "09be79226189ecc5b53baed7eb9d9d72352522622770aed5a2a61e5716e2f83a"
 
   url "https://github.com/johnsusek/burner-mac-desktops-mcp/releases/download/v#{version}/burner-#{version}.zip"
   name "Burner"
